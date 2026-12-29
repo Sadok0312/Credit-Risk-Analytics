@@ -1,0 +1,12 @@
+Variable,Importance
+num__ratio_endettement,0.5215033131520815
+num__revenu_annuel,0.23268374664634098
+num__montant_credit,0.18007990486181513
+num__score_credit,0.02859177602311474
+num__taux_interet,0.010708884073876563
+cat__type_contrat_CDI,0.007710146733174653
+num__duree_credit,0.007191579908731747
+num__age,0.005500521802815993
+cat__type_contrat_Sans emploi,0.00506816279618889
+cat__type_contrat_Retraité,0.0005165323153002583
+cat__type_contrat_Indépendant,0.00044543168655953924
